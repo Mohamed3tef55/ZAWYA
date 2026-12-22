@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زاوية (Zawya) — معرض التصميم المعماري</title>
+  <meta name="description" content="استوديو زاوية (Zawya) للتصميم المعماري — تصوّرات ومخططات أرضية لفلل ومكاتب وشقق بباقات واضحة بالدولار الأمريكي.">
+  <link rel="icon" type="image/svg+xml" href="assets/zawya-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1) الشريط العلوي (هيدر مريمية هادئة) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="زاوية Zawya — معرض التصميم المعماري">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="#FAFBF9" stroke="#2B3E34" stroke-width="1.6"/>
+            <path d="M14 13v21h21" stroke="#2B3E34" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+            <path d="M21 34v-8.5a7 7 0 0 1 14 0V34" stroke="#4B6754" stroke-width="1.9" stroke-linecap="round"/>
+            <line x1="14" y1="20" x2="18.5" y2="20" stroke="#4B6754" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="28" y1="34" x2="28" y2="29.5" stroke="#4B6754" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="28" cy="23.5" r="2" fill="#2B3E34"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-primary">زاويــــــة</span>
+          <span class="brand-en" dir="ltr">ZAWYA</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#designs">التصاميم</a>
+        <a href="#packages">الأسعار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2) الواجهة الرئيسية -->
+    <section class="hero-section" aria-label="الواجهة الرئيسية">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">معرض زاوية للتصميم المعماري</p>
+          <h1 class="hero-title">من أول خطّ لحد شكل المكان.</h1>
+          <p class="hero-description">
+            شوف تصوّرات لفلل ومكاتب وشقق مع مخططاتها الأرضية، وقارن الباقات حسب المرحلة اللي مشروعك فيها.
+          </p>
+          <div class="hero-actions">
+            <a href="#designs" class="btn-primary">تصفّح التصاميم</a>
+            <a href="#packages" class="btn-link">الباقات والأسعار</a>
+          </div>
+        </div>
+
+        <div class="hero-arch-wrap">
+          <div class="hero-arch-outline" aria-hidden="true"></div>
+          <div class="hero-arch-frame">
+            <img
+              src="assets/hero-courtyard-villa.jpg"
+              alt="فيلا بفناء داخلي وأقواس وشجر زيتون وحوض ميّه — تصوّر معماري"
+            >
+            <span class="hero-tag">فيلا بفناء داخلي · تصوّر معماري</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) قسم نماذج التصاميم (12 تصميماً فريداً) -->
+    <section class="designs-section" id="designs">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">نماذج للعرض</p>
+          <div class="section-header-row">
+            <h2 class="section-title">اختار نوع المساحة</h2>
+            <p class="section-subtitle">12 نموذجاً — كل نموذج فيه منظور معماري ومخطط تصوّري</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="تصفية حسب نوع المساحة">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">الكل <span class="filter-count">12</span></button>
+          <button type="button" class="filter-btn" data-filter="villa" aria-pressed="false">فلل <span class="filter-count">4</span></button>
+          <button type="button" class="filter-btn" data-filter="office" aria-pressed="false">مكاتب <span class="filter-count">4</span></button>
+          <button type="button" class="filter-btn" data-filter="apartment" aria-pressed="false">شقق <span class="filter-count">4</span></button>
+        </div>
+
+        <div class="designs-grid" id="designs-grid">
+          <!-- 1 -->
+          <article class="design-card" data-category="villa" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم فيلا بفناء داخلي">
+            <div class="card-media">
+              <img src="assets/villa-courtyard.jpg" alt="منظور معماري ومخطط أرضي لفيلا بفناء داخلي">
+              <span class="price-badge"><span class="price-val">$10,000</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">فيلا</p>
+              <h3 class="card-title">فيلا بفناء داخلي</h3>
+              <p class="card-desc">أقواس وظل طبيعي حول فناء مزروع</p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="design-card" data-category="office" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم مكتب تنفيذي بخشب جوز وزجاج">
+            <div class="card-media">
+              <img src="assets/office-executive.jpg" alt="منظور معماري ومخطط أرضي لمكتب تنفيذي بخشب جوز وزجاج">
+              <span class="price-badge"><span class="price-val">$2,900</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">مكتب</p>
+              <h3 class="card-title">مكتب تنفيذي بخشب جوز وزجاج</h3>
+              <p class="card-desc">غرفة مدير ومجلس استقبال وإضاءة معمارية هادئة</p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="design-card" data-category="apartment" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم شقة دوبلكس بواجهة زجاجية">
+            <div class="card-media">
+              <img src="assets/apt-duplex.jpg" alt="منظور معماري ومخطط أرضي لشقة دوبلكس بواجهة زجاجية">
+              <span class="price-badge"><span class="price-val">$1,450</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">شقة</p>
+              <h3 class="card-title">شقة دوبلكس بواجهة زجاجية</h3>
+              <p class="card-desc">معيشة مزدوجة الارتفاع وسلم خشبي مفتوح</p>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="design-card" data-category="villa" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم فيلا ساحلية بتراس مفتوح">
+            <div class="card-media">
+              <img src="assets/villa-coastal.jpg" alt="منظور معماري ومخطط أرضي لفيلا ساحلية بتراس مفتوح">
+              <span class="price-badge"><span class="price-val">$8,500</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">فيلا</p>
+              <h3 class="card-title">فيلا ساحلية بتراس مفتوح</h3>
+              <p class="card-desc">تراس حجري واسع ومسبح هادئ وإطلالة بانورامية</p>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="design-card" data-category="office" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم مكتب بطابع صناعي">
+            <div class="card-media">
+              <img src="assets/office-industrial.jpg" alt="منظور معماري ومخطط أرضي لمكتب بطابع صناعي">
+              <span class="price-badge"><span class="price-val">$2,400</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">مكتب</p>
+              <h3 class="card-title">مكتب بطابع صناعي</h3>
+              <p class="card-desc">طوب مكشوف وشبابيك عالية ومساحة عمل مشتركة</p>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="design-card" data-category="apartment" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم شقة ثلاث غرف بطابع هادئ">
+            <div class="card-media">
+              <img src="assets/apt-three-bedroom.jpg" alt="منظور معماري ومخطط أرضي لشقة ثلاث غرف بطابع هادئ">
+              <span class="price-badge"><span class="price-val">$950</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">شقة</p>
+              <h3 class="card-title">شقة ثلاث غرف بطابع هادئ</h3>
+              <p class="card-desc">مطبخ مفتوح وجزيرة رخام وغرفة معيشة مشمسة</p>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="design-card" data-category="villa" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم فيلا مودرن بواجهة حجرية">
+            <div class="card-media">
+              <img src="assets/villa-stone.jpg" alt="منظور معماري ومخطط أرضي لفيلا مودرن بواجهة حجرية">
+              <span class="price-badge"><span class="price-val">$6,800</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">فيلا</p>
+              <h3 class="card-title">فيلا مودرن بواجهة حجرية</h3>
+              <p class="card-desc">واجهة حجرية وشيش خشب ومدخل مظلّل</p>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="design-card" data-category="office" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم مكتب بقاعة اجتماعات زجاج">
+            <div class="card-media">
+              <img src="assets/office-glass.jpg" alt="منظور معماري ومخطط أرضي لمكتب بقاعة اجتماعات زجاج">
+              <span class="price-badge"><span class="price-val">$1,850</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">مكتب</p>
+              <h3 class="card-title">مكتب بقاعة اجتماعات زجاج</h3>
+              <p class="card-desc">توزيع مفتوح يفصل بين الشغل والاجتماعات</p>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="design-card" data-category="apartment" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم شقة غرفتين ببلكونة">
+            <div class="card-media">
+              <img src="assets/apt-two-bedroom.jpg" alt="منظور معماري ومخطط أرضي لشقة غرفتين ببلكونة">
+              <span class="price-badge"><span class="price-val">$500</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">شقة</p>
+              <h3 class="card-title">شقة غرفتين ببلكونة</h3>
+              <p class="card-desc">معيشة وسفرة مفتوحين على البلكونة</p>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="design-card" data-category="villa" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم فيلا حديقة بدور واحد">
+            <div class="card-media">
+              <img src="assets/villa-garden.jpg" alt="منظور معماري ومخطط أرضي لفيلا حديقة بدور واحد">
+              <span class="price-badge"><span class="price-val">$5,200</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">فيلا</p>
+              <h3 class="card-title">فيلا حديقة بدور واحد</h3>
+              <p class="card-desc">جلسات خارجية مظلّلة وربط مباشر بين المعيشة والحديقة</p>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="design-card" data-category="office" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم استوديو عمل إبداعي مضيء">
+            <div class="card-media">
+              <img src="assets/office-studio.jpg" alt="منظور معماري ومخطط أرضي لاستوديو عمل إبداعي مضيء">
+              <span class="price-badge"><span class="price-val">$1,500</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">مكتب</p>
+              <h3 class="card-title">استوديو عمل إبداعي مضيء</h3>
+              <p class="card-desc">طاولات تصميم مفتوحة ومكتبة خامات وإضاءة نهارية</p>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="design-card" data-category="apartment" tabindex="0" role="button" aria-label="عرض تفاصيل تصميم شقة مدينة بغرفة واحدة">
+            <div class="card-media">
+              <img src="assets/apt-one-bedroom.jpg" alt="منظور معماري ومخطط أرضي لشقة مدينة بغرفة واحدة">
+              <span class="price-badge"><span class="price-val">$100</span></span>
+            </div>
+            <div class="card-body">
+              <p class="card-type">شقة</p>
+              <h3 class="card-title">شقة مدينة بغرفة واحدة</h3>
+              <p class="card-desc">ركن شغل جنب الشباك وفاصل زجاجي لغرفة النوم</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-note">
+          الأسعار مقترحة بالدولار، لكل تصميم سعر مستقل — الفلل من <span class="price-val">$5,000</span> إلى <span class="price-val">$10,000</span>، والمكاتب من <span class="price-val">$1,500</span> إلى <span class="price-val">$3,000</span>، والشقق من <span class="price-val">$100</span> إلى <span class="price-val">$1,500</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4) قسم باقات التصميم -->
+    <section class="packages-section" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">بالدولار الأمريكي</p>
+          <div class="section-header-row">
+            <h2 class="section-title">باقات التصميم</h2>
+            <p class="section-subtitle">من <span class="price-val">$100</span> لحد <span class="price-val">$10,000</span> حسب نطاق المشروع</p>
+          </div>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <h3 class="package-name">فكرة أولى</h3>
+            <p class="package-price"><span class="price-val">$100</span></p>
+            <p class="package-desc">بداية سريعة لاستكشاف اتجاه التصميم.</p>
+            <ul class="package-features">
+              <li>تصوّر واحد لمساحة صغيرة</li>
+              <li>لوحة إلهام وخامات</li>
+            </ul>
+          </article>
+
+          <article class="package-card">
+            <h3 class="package-name">تصميم مساحة</h3>
+            <p class="package-price"><span class="price-val">$500</span></p>
+            <p class="package-desc">توزيع واضح لمساحة واحدة قابلة للتنفيذ.</p>
+            <ul class="package-features">
+              <li>مخطط توزيع تصوّري</li>
+              <li>منظور داخلي مبدئي</li>
+            </ul>
+          </article>
+
+          <article class="package-card is-recommended">
+            <span class="rec-pill">موصى به</span>
+            <h3 class="package-name">تصميم متكامل</h3>
+            <p class="package-price"><span class="price-val">$2,000</span></p>
+            <p class="package-desc">هوية متكاملة لعدة فراغات داخل المشروع.</p>
+            <ul class="package-features">
+              <li>توزيع وخامات لعدة مساحات</li>
+              <li>مجموعة مناظير معمارية</li>
+            </ul>
+          </article>
+
+          <article class="package-card">
+            <h3 class="package-name">مشروع مخصّص</h3>
+            <p class="package-price"><span class="price-val">$10,000</span></p>
+            <p class="package-desc">دراسة شاملة للفلل والمشاريع الكاملة.</p>
+            <ul class="package-features">
+              <li>دراسة تصميم موسّعة</li>
+              <li>تطوير التصوّر حسب نطاق متفق عليه</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="section-note">
+          الباقات والأسعار مقترحة، والمخططات تصوّرية وليست بديلاً عن الرسومات الهندسية المعتمدة.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5) الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="32" height="32" fill="none">
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="#FAFBF9" stroke="#2B3E34" stroke-width="1.6"/>
+            <path d="M14 13v21h21" stroke="#2B3E34" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+            <path d="M21 34v-8.5a7 7 0 0 1 14 0V34" stroke="#4B6754" stroke-width="1.9" stroke-linecap="round"/>
+            <circle cx="28" cy="23.5" r="2" fill="#2B3E34"/>
+          </svg>
+        </span>
+        <span class="footer-name">زاوية</span>
+        <span class="footer-brand-en" dir="ltr">Zawya</span>
+      </div>
+      <p class="footer-caption">معرض تصاميم معمارية تصوّرية</p>
+    </div>
+  </footer>
+
+  <!-- نافذة معاينة التصميم بدقة كاملة مع التنقل بين التصاميم -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" aria-label="إغلاق المعاينة" data-close-lightbox>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="lightbox-image-wrap">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="التصميم السابق">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="التصميم التالي">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-meta">
+        <div>
+          <p class="lightbox-type" id="lightbox-type"></p>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-side">
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <span class="lightbox-price price-val" id="lightbox-price"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
