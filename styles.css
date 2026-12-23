@@ -638,7 +638,135 @@ button {
 }
 
 /* ============================================
-   5) الفوتر
+   5) قسم التواصل
+   ============================================ */
+.contact-section {
+  scroll-margin-top: calc(var(--header-h) + 8px);
+  padding-block: 88px;
+  background-color: var(--bg-mist);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.contact-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+a.contact-card:hover,
+a.contact-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(75, 103, 84, 0.42);
+  outline: none;
+}
+
+a.contact-card-whatsapp:hover,
+a.contact-card-whatsapp:focus-visible {
+  border-color: #1F6E4A;
+}
+
+.contact-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--moss-soft);
+  color: var(--pine);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+  transition: background-color 0.24s ease, color 0.24s ease;
+}
+
+a.contact-card:hover .contact-icon {
+  background-color: var(--pine);
+  color: var(--bg-white);
+}
+
+a.contact-card-whatsapp:hover .contact-icon-whatsapp {
+  background-color: #1F6E4A;
+  color: #FFFFFF;
+}
+
+.contact-label {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--moss);
+}
+
+.contact-value {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--pine);
+  width: 100%;
+}
+
+.contact-email {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.contact-hint {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+a.contact-card:hover .contact-hint {
+  color: var(--pine);
+}
+
+/* زر واتساب عائم */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  inset-inline-end: 24px;
+  z-index: 45;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: var(--pine);
+  color: var(--bg-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 28px rgba(43, 62, 52, 0.26);
+  border: 1px solid rgba(250, 251, 249, 0.25);
+  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus-visible {
+  background-color: #1F6E4A;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 16px 34px rgba(31, 110, 74, 0.34);
+  outline: none;
+}
+
+/* ============================================
+   6) الفوتر
    ============================================ */
 .site-footer {
   background-color: var(--header-bg);
@@ -866,7 +994,8 @@ button {
   }
 
   .designs-grid,
-  .packages-grid {
+  .packages-grid,
+  .contact-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -874,6 +1003,15 @@ button {
 @media (max-width: 640px) {
   .container {
     padding-inline: 18px;
+  }
+
+  .main-nav {
+    gap: 2px;
+  }
+
+  .main-nav a {
+    padding: 8px 10px;
+    font-size: 0.86rem;
   }
 
   .brand-en {
@@ -901,14 +1039,23 @@ button {
   }
 
   .designs-section,
-  .packages-section {
+  .packages-section,
+  .contact-section {
     padding-block: 58px;
   }
 
   .designs-grid,
-  .packages-grid {
+  .packages-grid,
+  .contact-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 18px;
+  }
+
+  .whatsapp-float {
+    bottom: 16px;
+    inset-inline-end: 16px;
+    width: 48px;
+    height: 48px;
   }
 
   .filter-bar {
